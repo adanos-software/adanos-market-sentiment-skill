@@ -12,7 +12,7 @@ license: MIT
 metadata:
   author: adanos-software
   version: "0.1.0"
-  homepage: "https://adanos.org/"
+  homepage: "https://adanos.com/"
   documentation: "https://api.adanos.org/docs"
 ---
 
@@ -39,7 +39,7 @@ Protected endpoints require an API key:
 export ADANOS_API_KEY="sk_live_your_key_here"
 ```
 
-Get a key from `https://adanos.org/register`.
+Get a key from `https://adanos.com/register`.
 
 The bundled helper is dependency-free and uses Node.js `fetch`:
 

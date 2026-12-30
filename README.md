@@ -1,6 +1,6 @@
 # Adanos Market Sentiment Skill
 
-Official agent skill for the [Adanos Market Sentiment API](https://adanos.org/).
+Official agent skill for the [Adanos Market Sentiment API](https://adanos.com/).
 
 Adanos provides API-first market sentiment data for stocks and crypto from
 Reddit, X / FinTwit, financial news, and Polymarket signals.
@@ -25,7 +25,7 @@ Protected endpoints require an Adanos API key.
 export ADANOS_API_KEY="sk_live_your_key_here"
 ```
 
-Get a key at [adanos.org/register](https://adanos.org/register).
+Get a key at [adanos.com/register](https://adanos.com/register).
 
 ## Included Skill
 
